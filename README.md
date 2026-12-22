@@ -8,7 +8,7 @@
   <img src="https://i.imgur.com/jtBGTEw.gif" alt="readme-banner-gif" style="width: 100%; height: auto;">
 </div>
 
-### I'm currently working on... [ikariam-tracker](https://github.com/enrtorgil/ikariam-tracker "Code at private repository 🔒")
+### I'm currently working on... [ikariam-tracker](https://ikatracker.com "Live site, code in a private repository 🔒"), [tikkin](https://tikkin.enrtorgil.dpdns.org "Live demo, open source") and [kanban-board](https://kanbanboard.enrtorgil.dpdns.org "Live demo, open source")
 
 <table align="center">
   <tr>
